@@ -1,5 +1,7 @@
 # KytyPS5 (performance fork)
 
+**English** | [Português (Brasil)](docs/README.pt-BR.md)
+
 ## Frame rate: this fork vs original KytyPS5
 
 | Configuration | Resolution | Original KytyPS5 | This fork | Gain |
